@@ -1,5 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2563eb">
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
 <head><style data-metaai-safe-area>:root { scroll-padding-top: var(--safe-area-scroll-padding-top, 0px); }
 [data-safe-area-inset-root]::before {
   background: inherit;
