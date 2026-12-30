@@ -1,0 +1,14 @@
+طريقة التركيب يا بطل:
+1- ارفع الملفات الأربعة هذه في مستودع math-heroes-grade2 جنب index.html:
+manifest.json
+service-worker.js
+icon-192.png
+icon-512.png
+
+2- افتح index.html في GitHub واضغط علامة القلم للتعديل
+3- الصق الكود اللي في ملف (الصق-هذا-في-index.txt) مثل ما هو موضح فيه
+4- اضغط Commit changes لحفظ التعديل
+5- انتظر دقيقتين وافتح رابط اللعبة في Chrome
+6- اضغط الثلاث نقاط واختر تثبيت التطبيق
+
+الرابط: https://spahfon90-crypto.github.io/math-heroes-grade2/
