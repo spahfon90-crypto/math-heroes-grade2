@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.spahfon90crypto.mathheroes",
+        "sha256_cert_fingerprints": ["E7:FB:3A:7E:61:14:FF:EE:EF:36:B2:B8:0D:36:DB:EF:EF:ED:F2:BC:95:DA:6E:8D:BB:C3:EF:4E:F4:50:CB:1C"]
+      }
+    }]
